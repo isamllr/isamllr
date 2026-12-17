@@ -1,10 +1,10 @@
 ### Isabel Müller
 
-Solution architect for regulated industries in Zurich: data platforms, governance and AI.
+Solution architect for regulated industries in Zurich: AI agents on governed data.
 
 Five years in Azure CAT, the customer-facing part of Azure Engineering, on some of Microsoft's most
-complex customer deployments in Europe and the US. Today I work with Swiss financial institutions on
-data platforms, governance and AI readiness. In personal projects I build with Claude: small apps,
+complex customer deployments in Europe and the US. Today I bring copilots and AI agents onto governed
+data at Swiss financial institutions. In personal projects I build with Claude: small apps,
 automation and evaluation tooling.
 
 **Now**
